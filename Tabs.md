@@ -8,7 +8,7 @@ Search tab is the place you search for a specific ID, name or perhaps all everyt
 For example: The search word is "Warglaive". When searching, no results will appear, unless an object with "Warglaive" exist. However, you can place '%' in the beginning: "%Warglaive" and anything before "Warglaive" will appear: "Illidan's Warglaive".
 
 ### Script
-This is where you can preview the generated script by the program. After editing, it is possible to query to the logged database.
+This is where you can preview the generated script by the program. After editing, it is possible to execute the query to the database.
 ___
 ### POPUPS
 Manti has three popups available: Selection, Checklist & Entity.
