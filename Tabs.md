@@ -1,5 +1,5 @@
 # Tabs
-### Self-explaining
+### Self-explain
 Most of the content in this program is self-explained.
 
 ### Search
