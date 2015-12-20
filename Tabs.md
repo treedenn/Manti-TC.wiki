@@ -3,7 +3,7 @@
 Most of the content in this program is self-explained.
 
 ### Search
-Search tab is the place you search for a specific ID, name or perhaps all listed. The text-boxes are usually equal search, unless the search begins or ends with '%'. This tells the program/database so search for anything before or after the word.
+Search tab is the place you search for a specific ID, name or perhaps all everything. The text-boxes are usually equal search, unless the search begins or ends with '%'. This tells the program/database so search for anything before or after the word.
 
 For example: The search word is "Warglaive". When searching, no results will appear, unless an object with "Warglaive" exist. However, you can place '%' in the beginning: "%Warglaive" and anything before "Warglaive" will appear: "Illidan's Warglaive".
 
