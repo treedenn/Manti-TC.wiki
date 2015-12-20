@@ -1,1 +1,1 @@
-Welcome to the Manti-TC wiki!
+# Manti Manager
